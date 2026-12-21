@@ -4,10 +4,10 @@ from PySide6.QtWidgets import QDialog, QDialogButtonBox, QLabel, QVBoxLayout, QW
 
 APP_NAME = "Linxira Recovery Diagnostics"
 APP_VERSION = "0.3.2"
-HOMEPAGE_URL = "https://linxira-os.github.io/"
+HOMEPAGE_URL = "https://linxira.github.io/"
 REPOSITORY_URL = "https://github.com/Linxira-OS/linxira-recovery-diagnostics"
 ISSUES_URL = f"{REPOSITORY_URL}/issues"
-DOCUMENTATION_URL = "https://linxira-os.github.io/linxira-wiki/"
+DOCUMENTATION_URL = "https://linxira.github.io/linxira-wiki/"
 
 
 def show_about(parent: QWidget | None = None) -> QDialog:
