@@ -19,8 +19,8 @@ dependencies = ["PySide6>=6.7"]
 
 [project.urls]
 Homepage = "https://linxira.github.io/"
-Repository = "https://github.com/Linxira-OS/linxira-recovery-diagnostics"
-Issues = "https://github.com/Linxira-OS/linxira-recovery-diagnostics/issues"
+Repository = "https://github.com/Linxira/linxira-recovery-diagnostics"
+Issues = "https://github.com/Linxira/linxira-recovery-diagnostics/issues"
 Documentation = "https://linxira.github.io/linxira-wiki/"
 
 [project.optional-dependencies]

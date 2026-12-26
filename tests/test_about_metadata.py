@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 
 
 ROOT = Path(__file__).parents[1]
-REPOSITORY = "https://github.com/Linxira-OS/linxira-recovery-diagnostics"
+REPOSITORY = "https://github.com/Linxira/linxira-recovery-diagnostics"
 
 
 class AboutMetadataTests(unittest.TestCase):
